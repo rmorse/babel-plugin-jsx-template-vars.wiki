@@ -58,7 +58,7 @@ _This should only be added to your **pre-render** build._
 
 ### 3. Define which variables in your components will be template variables.
 
-Add a `templateVars` property to your component to specificy which variable will be exposed.
+Add a `templateVars` property to your component to specificy which variables will be exposed.
 
 The format is an array, of strings (or arrays with additional config):
 
@@ -85,29 +85,39 @@ Replacement variables are variables that will need to be replaced by a dynamic v
 
 In Handlebars this would be: `{{name}}`, and if using PHP this would be: `<?php echo $data['name'] ?>`.
 
+The default variable type is a replacement variable:
+
+```Person.templateVars = [ 'name' ];```
+
+The type can also be passed as an arguement:
+
+```Person.templateVars = [ [ 'name', { type: 'replace' } ] ];```
+
+
 ### 2. Control variables (showing/hiding content)
 Depending on the value of a specific variable, you might wish to show or hide content in your component.  Use the `control` type variable to signify this.
 
 E.g.:
 ```jsx
-Person.templateVars = [ 'name', 'favoriteColor', [ 'show', { type: 'control' } ] ];
+Person.templateVars = [ 'name', [ 'show', { type: 'control' } ] ];
 ```
+
+Here `show` is used a control variable.
+
 
 ### 3. Lists (and repeatable elements)
 
-Its important to have a mechanism for showing repeatable content, or lists. 
+It is important to have a mechanism for showing repeatable content like arrays or lists. 
 
 This is supported with some limitations, and is signified by the `list` variable type:
 
 ```js
-// Setup favoriteColors as type list with objects as children.
 Person.templateVars = [ 'name', [ 'favoriteColors', { type: 'list' } ] ];
 ```
 
-
 ## Exposing variables
 
-The above examples have all used variables derived from desctructured `props` passed into a component. 
+The above example uses variables derived from desctructured `props` passed into a component. 
 
 Any variable (identifier) that resides directly in the components scope can be used:
 
