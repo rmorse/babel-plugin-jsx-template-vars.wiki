@@ -5,7 +5,7 @@ This allows for rendering in a range of environments that do not support JavaScr
 ## Adding helpers
 Handlebars doesn't come with out of the box support for conditions such as `equals` and `not equals` which are only required if you are using **control** type variables.
 
-This plugin uses the following helpers:
+This plugin uses the following helpers for **control variable** expressions:
  - `if_truthy`
  - `if_falsy`
  - `if_equal`
