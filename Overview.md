@@ -37,17 +37,10 @@ There are **a fair few limitations** so your mileage may vary.
 
 `npm install babel-plugin-jsx-template-vars`
 
-### 2. Add to babel as a plugin
+### 2. Add to babel as a plugin to your pre-render build
 
-#### Via .babelrc
-```js
-{
-  "plugins": [
-    "babel-plugin-jsx-template-vars"
-  ]
-}
-```
-#### With babel-loader + webpack
+#### E.g. With babel-loader + webpack
+_This should only be added to you **pre-render** build._
 ```js
 {
     test: /\.(js|jsx|tsx|ts)$/,
@@ -61,14 +54,7 @@ There are **a fair few limitations** so your mileage may vary.
     }
 },
 ```
-
-**Note:** You will still need to add this transform to your existing builds (with the option `tidyOnly: true`) so that the `.templateVars` properties are removed from your production/development code, e.g.
-
-```js
-plugins: [
-    [ 'babel-plugin-jsx-template-vars', { tidyOnly: true } ]
-],
-```
+[There are some additional initialisation options in the wiki.](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Installation)
 
 ### 3. Define which variables in your components will be template variables.
 
