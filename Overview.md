@@ -129,7 +129,7 @@ Person.templateVars = [ 'name', [ 'favoriteColors', { type: 'list' } ] ];
 
 ## Exposing variables
 
-The above example uses variables derived from desctructured `props` passed into a component. 
+The above example uses variables derived from destructured `props` passed into a component. 
 
 Any variable (identifier) that resides directly in the components scope can be used:
 
