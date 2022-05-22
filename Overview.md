@@ -91,7 +91,7 @@ The default variable type is a replacement variable:
 Person.templateVars = [ 'name' ];
 ```
 
-The type can also be passed as an arguement:
+The type can also be passed as an argument:
 
 ```js
 Person.templateVars = [ [ 'name', { type: 'replace' } ] ];
