@@ -16,11 +16,11 @@ These should be added as custom helpers to your handlebars implementation.
 [An implemenation of these helpers using the Handlebars PHP package is provided here](https://gist.github.com/rmorse/3653f811407ef3a3ec649c8de315085f).
 
 ## Known handlebars implemenations
- - [PHP](https://github.com/salesforce/handlebars-php)- available via github and maintained by Salesforce
- - Ruby - 
- - Java - 
+ - [PHP](https://github.com/salesforce/handlebars-php) - available via github and maintained by Salesforce
+ - [Ruby](https://github.com/SmartBear/ruby-handlebars) - available via github and maintained by Smart Bear
+ - [Java](https://github.com/jknack/handlebars.java) - available via github and maintained by jknack
 
-> Let us know if there are any you think are missing.
+> Let us know if there are any missing.
 
 ## Using a custom language
 Since we released the initial "in-development" version, support has been added for the [PHP language](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/PHP) and [custom languages](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Custom-languages) - this means it's no longer necessary to install handlebars on your server with PHP.
