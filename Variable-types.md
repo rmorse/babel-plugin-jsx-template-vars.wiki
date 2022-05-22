@@ -64,7 +64,7 @@ By signifying the variable as a control variable, the statement and expression i
 > The control variable and condition to evaluate is parsed from the source code automatically but **has significant limitations**.
 
 ### Current restrictions of control variables
- - Only detects conditions in a JSX expression container (e.g., in a components return function, or between opening and closing JSX tags `<>...</>`) 
+ - Only detects conditions in a JSX expression container - e.g., in a components return function, or between opening and closing JSX tags `<>...</>`
  - JSX expressions must use `&&` to evaluate the condition and [show the JSX content as shown in the React JS docs](https://reactjs.org/docs/conditional-rendering.html).
  - Supports 4 types of expressions:
     1. `truthy` - if the value is truthy, show the content.
