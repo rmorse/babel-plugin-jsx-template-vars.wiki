@@ -6,4 +6,4 @@
   - [PHP](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/PHP)
   - [Custom languages](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Custom-languages)
 - [Variable types](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Variable-types)
-
+- [Usage example showing all supported features](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/full-usage-example)
