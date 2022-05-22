@@ -15,7 +15,7 @@ These should be added as custom helpers to your handlebars implementation.
 
 [An implementation of these helpers using the Handlebars PHP package is provided here](https://gist.github.com/rmorse/3653f811407ef3a3ec649c8de315085f).
 
-## Known handlebars implemenations
+## Known handlebars implementations
  - [PHP](https://github.com/salesforce/handlebars-php) - available via github and maintained by Salesforce
  - [Ruby](https://github.com/SmartBear/ruby-handlebars) - available via github and maintained by Smart Bear
  - [Java](https://github.com/jknack/handlebars.java) - available via github and maintained by jknack
