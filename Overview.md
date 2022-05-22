@@ -87,22 +87,26 @@ In Handlebars this would be: `{{name}}`, and if using PHP this would be: `<?php 
 
 The default variable type is a replacement variable:
 
-```Person.templateVars = [ 'name' ];```
+```js
+Person.templateVars = [ 'name' ];
+```
 
 The type can also be passed as an arguement:
 
-```Person.templateVars = [ [ 'name', { type: 'replace' } ] ];```
+```js
+Person.templateVars = [ [ 'name', { type: 'replace' } ] ];
+```
 
 
 ### 2. Control variables (showing/hiding content)
 Depending on the value of a specific variable, you might wish to show or hide content in your component.  Use the `control` type variable to signify this.
 
 E.g.:
-```jsx
+```js
 Person.templateVars = [ 'name', [ 'show', { type: 'control' } ] ];
 ```
 
-Here `show` is used a control variable.
+In this example `show` is used a control variable.
 
 
 ### 3. Lists (and repeatable elements)
