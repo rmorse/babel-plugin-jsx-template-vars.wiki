@@ -6,14 +6,6 @@
 
 This should be added to your [**pre-render** build](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Pre-render-build).
 
-### Via .babelrc
-```js
-{
-  "plugins": [
-    "babel-plugin-jsx-template-vars"
-  ]
-}
-```
 ### With babel-loader + webpack
 ```js
 {
@@ -27,6 +19,16 @@ This should be added to your [**pre-render** build](https://github.com/rmorse/ba
         presets: []
     }
 },
+```
+
+### Via `.babelrc`
+_Using `.babelrc` will likely affect all of your builds, so it might not be the best option as we need different configurations for different builds._
+```js
+{
+  "plugins": [
+    "babel-plugin-jsx-template-vars"
+  ]
+}
 ```
 
 > **Note**
