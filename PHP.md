@@ -22,7 +22,7 @@ You could use output buffering to capture the output to a variable to use elsewh
 ## Supplying data
 The PHP code will use `$data` as the main object for all variables reference throughout the template, and exposed template vars should be accessible via array keys.
 
-```
+```jsx
 const HelloWorld = ({ name }) => (
   <div>
     <h1>Hello {name}</h1>
@@ -48,7 +48,7 @@ Therefor an object must be created in the same scope such as:
 ```
 
 ## Escaping output and customising variable names
-If you want to supply a custom escaping function (you probably should!), then its best to duplicate the PHP language config, and supply this as a custom language, with your escaping functions included in the output.
+If you want to supply a custom escaping function (you probably should), then its best to duplicate the PHP language config, and supply this as a custom language, with your escaping functions included in the output.
 
 [An example of this can be found on the custom language page](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Custom-languages#defining-a-custom-lanaguage).
 
