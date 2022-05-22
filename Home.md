@@ -54,7 +54,7 @@ _This should only be added to your **pre-render** build._
     }
 },
 ```
-[There are some additional initialisation options in the wiki.](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Installation)
+[There are some additional initialisation options and things to watch out for](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Installation).
 
 ### 3. Define which variables in your components will be template variables.
 
