@@ -1,5 +1,8 @@
 Custom languages are supported and can be defined in your build process by passing arguments to this plugin via your babel config.
 
+> **Note**
+> This is a first pass at adding custom languages and for now is over simplified.  Expect breaking changes.
+
 ## Defining a custom lanaguage
 
 A custom language doesn't have be a different language to the ones we provide, but also allows you add your own modifications, such as escaping functions, and variable names that are output.
