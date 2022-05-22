@@ -12,7 +12,7 @@ Currently supports 2 output languages:
 
 Template variables are variables in your components which you want to expose so that they can be used in another templating langauage.
 
-They will usually be variables coming from an external data source, such as a database or API.
+They will usually be variables coming from an external data source, such as a database or an API.
 
 The idea is that this transform will replace selected variables (across the components you specify) with the correct code or tag corresponding to your chosen language.
 
