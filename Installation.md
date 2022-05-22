@@ -2,7 +2,7 @@
 
 `npm install -D babel-plugin-jsx-template-vars`
 
-## 2. Add to babel as a plugin
+## 2. Add to babel as a plugin to your pre-render
 
 This should be added to your [**pre-render** build](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Pre-render-build).
 
@@ -31,6 +31,7 @@ _Using `.babelrc` will likely affect all of your builds, so it might not be the 
 }
 ```
 
+## 3. Add to babel as a plugin to your existing builds
 > **Note**
 > You will still need to add this transform to your existing builds with the option `tidyOnly: true` so that the `.templateVars` properties are removed from your production/development code, e.g.
 
