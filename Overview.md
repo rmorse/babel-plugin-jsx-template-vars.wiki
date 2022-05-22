@@ -1,11 +1,12 @@
-# Babel JSX Template Vars
-A Babel transform for rendering a template friendly version of your JSX app.  
+This is a Babel transform for rendering a template friendly version of your JSX app.  
 
-Generates a pre-render for achieving SSR in environments which don't support JavaScript rendering.
+It generates the markup + code to be used in a **pre-render build** for achieving SSR in environments which don't support JavaScript rendering.
 
-Currently supports 2 output languages: Handlebars and PHP.
+Currently supports 2 output languages: 
+* [Handlebars](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Handlebars)
+* [PHP](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/PHP)
 
-Custom language definitions are also supported.
+[Custom language definitions are also supported](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Custom-languages).
 
 ## What are template variables?
 
