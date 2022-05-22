@@ -4,7 +4,8 @@ Custom languages are supported and can be defined in your build process by passi
 
 A custom language doesn't have be a different language to the ones we provide, but also allows you add your own modifications, such as escaping functions, and variable names that are output.
 
-This is an example of a custom language `phpwp` - essentailly - **PHP for WordPress**, which includes the WordPress escaping function `esc_html()` in the PHP output:
+This is an example of a custom language `phpwp` - essentailly - **PHP for WordPress**, which includes the WordPress escaping function `esc_html()` in the PHP output, otherwise, it is an [exact copy of the php language supplied with this plugin](https://github.com/rmorse/babel-plugin-jsx-template-vars/blob/main/languages/php.js):
+
 
 ```js
 const phpwp = {
@@ -39,7 +40,7 @@ const phpwp = {
 };
 ```
 
-To register and use this language, you have to specify in you babel config that the `phpwp` language will be used, and then supply it as a `customLanguage`:
+To register and use this language, you have to specify in your babel config that the `phpwp` language will be used, and then supply it as a `customLanguage`:
 
 ```js
 plugins: [ 
