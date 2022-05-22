@@ -15,10 +15,12 @@ These should be added as custom helpers to your handlebars implementation.
 
 [An implemenation of these helpers using the Handlebars PHP package is provided here](https://gist.github.com/rmorse/3653f811407ef3a3ec649c8de315085f).
 
-### Handlebars implemenations
+### Known handlebars implemenations
  - PHP - 
  - Ruby - 
  - Java - 
+
+> Let us know if there are any you think are missing.
 
 ### Using a custom language
 Since we released the initial "in-development" version, support has been added for the [PHP language](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/PHP) and [custom languages](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Custom-languages) - this means it's no longer necessary to install handlebars on your server with PHP.
