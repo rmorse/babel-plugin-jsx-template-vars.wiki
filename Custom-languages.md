@@ -4,7 +4,7 @@ Custom languages are supported and can be defined in your build process by passi
 
 A custom language doesn't have be a different language to the ones we provide, but also allows you add your own modifications, such as escaping functions, and variable names that are output.
 
-This is an example of a custom language `phpwp` - essentailly - **PHP for WordPress**, which includes WordPress escaping functions in the PHP output:
+This is an example of a custom language `phpwp` - essentailly - **PHP for WordPress**, which includes the WordPress escaping function `esc_html()` in the PHP output:
 
 ```js
 const phpwp = {
