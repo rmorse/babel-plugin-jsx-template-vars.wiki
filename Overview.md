@@ -115,6 +115,11 @@ This is supported with some limitations, and is signified by the `list` variable
 Person.templateVars = [ 'name', [ 'favoriteColors', { type: 'list' } ] ];
 ```
 
+
+***
+
+**[More information on Variable Types can be found in the Wiki](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Variable-types).**
+
 ## Exposing variables
 
 The above example uses variables derived from desctructured `props` passed into a component. 
@@ -161,7 +166,7 @@ Person.templateVars = [ 'name', 'favoriteColor' ];
 
 [There is a working example using Handlebars output provided here](https://github.com/rmorse/ssr-preact-php-handlebars) (also, using PHP).
 
-**Open an issue if you have a demo project in other languages and we'll add it here.**
+**Please [open an issue](https://github.com/rmorse/babel-plugin-jsx-template-vars/issues/new) if you have a demo project in other languages and we'll add it here.**
 
 ## Caveats
 
