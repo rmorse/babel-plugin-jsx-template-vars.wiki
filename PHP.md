@@ -20,7 +20,7 @@ You could use output buffering to capture the output to a variable to use elsewh
 ```
 
 ## Supplying data
-The PHP code will use `$data` as the main object for all variables reference throughout the template, and exposed template vars should be accessible via array keys.
+The PHP code will use `$data` as the main object for all variables referenced throughout the template, and exposed template vars should be accessible via array keys with the same name.
 
 ```jsx
 const HelloWorld = ({ name }) => (
