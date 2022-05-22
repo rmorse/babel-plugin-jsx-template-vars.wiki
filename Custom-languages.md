@@ -1,4 +1,4 @@
-Custom languages are supported and can be defined in your build process by passing arguments to our plugin via your babel config.
+Custom languages are supported and can be defined in your build process by passing arguments to this plugin via your babel config.
 
 ## Defining a custom lanaguage
 
