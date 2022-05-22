@@ -13,7 +13,7 @@ This plugin uses the following helpers for **control variable** expressions:
 
 These should be added as custom helpers to your handlebars implementation.
 
-[An implemenation of these helpers using the Handlebars PHP package is provided here](https://gist.github.com/rmorse/3653f811407ef3a3ec649c8de315085f).
+[An implementation of these helpers using the Handlebars PHP package is provided here](https://gist.github.com/rmorse/3653f811407ef3a3ec649c8de315085f).
 
 ## Known handlebars implemenations
  - [PHP](https://github.com/salesforce/handlebars-php) - available via github and maintained by Salesforce
