@@ -110,7 +110,7 @@ To use repeatable elements and lists we have to use Handlebars tags, or a PHP `f
 </section>
 ```
 
-To achieve this, first we need to define which variable is array like `favoriteColors`, and then the object properties of the child to be iterated (or no properties if the child is a JavaScript primitive).
+To achieve this, first we need to define which variable is array like - `favoriteColors` - and then the object properties of the child to be iterated (or no properties if the child is a JavaScript primitive).
 
 ```jsx
 const Person = ( { name, favoriteColors } ) => {
