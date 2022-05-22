@@ -1,6 +1,6 @@
 The transform support direct compilation to the PHP language.
 
-Once you have generated your pre-render build, it should be saved as a PHP file and included in your application.
+> **Once you have generated your pre-render build, it should be saved as a PHP file and included in your application.**
 
 ## Including the template
 
