@@ -160,4 +160,6 @@ const Person = ( { name, favoriteColors } ) => {
         </>
     );
 };
+// Setup favoriteColors as type list with primitives.
+Person.templateVars = [ 'name', [ 'favoriteColors', { type: 'list' } ] ];
 ```
