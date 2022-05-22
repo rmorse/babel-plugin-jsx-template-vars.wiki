@@ -25,8 +25,8 @@ There are **a fair few limitations** so your mileage may vary.
 
 ## Workflow
 1. Assumes you already have a React/Preact app with your development/production builds setup.
-2. Create an additional build, a **pre-render** - which renders your app and extracts the rendered html (markup after running your app) into a file so it can be processed later on your server.
-3. **Add this plugin to the pre-render build** to add the template vars to the html output.
+2. Create an additional build, a pre-render - which renders your app and extracts the rendered html (markup after running your app) into a file so it can be processed later on your server.
+3. **Add this plugin to the pre-render build to add the template vars to the html output.**
 4. Configure by adding `.templateVars` to components that have dynamic data.
 5. Via your server side language, process the saved template file and pass in your data to get an SSR compatible pre-render.
 
