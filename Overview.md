@@ -77,7 +77,10 @@ Person.templateVars = [ 'name', 'favoriteColor' ];
 
 ## Template variable types
 
-There are 3 types of variables that have different behaviours:
+There are 3 types of variables that have different behaviours.
+
+> **Note**
+> **There are significant limitations with `control` and `list` type variables, [please check the docs for more information](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki/Variable-types).**
 
 ### 1. Replacement variables
 
