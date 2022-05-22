@@ -93,23 +93,6 @@ _Support for more expression types is planned._
 
 To use repeatable elements and lists we have to use Handlebars tags, or a PHP `foreach` loop to iterate over the list items.
 
-**Generated handlebars code would look like this:**
-```handlebars
-<section class="profile">
-    {{#favoriteColors}}
-        <p>A favorite color: {{label}}</p>
-    {{/favoriteColors}}
-</section>
-```
-**Generated PHP code would look like this:**
-```php
-<section class="profile">
-    <?php foreach ($data['favoriteColors'] as $item) { ?>
-        <p>A favorite color: <?php echo $item['label']; ?></p>
-    <?php } ?>
-</section>
-```
-
 To achieve this, first we need to define which variable is array like - `favoriteColors` - and then the object properties of the child to be iterated (or no properties if the child is a JavaScript primitive).
 
 ```jsx
@@ -128,6 +111,23 @@ const Person = ( { name, favoriteColors } ) => {
 };
 // Setup favoriteColors as type list with objects as children.
 Person.templateVars = [ 'name', [ 'favoriteColors', { type: 'list', child: { type: 'object', props: [ 'value', 'label' ] } } ] ];
+```
+
+**Generated handlebars code would look like this:**
+```handlebars
+<section class="profile">
+    {{#favoriteColors}}
+        <p>A favorite color: {{label}}</p>
+    {{/favoriteColors}}
+</section>
+```
+**Generated PHP code would look like this:**
+```php
+<section class="profile">
+    <?php foreach ($data['favoriteColors'] as $item) { ?>
+        <p>A favorite color: <?php echo $item['label']; ?></p>
+    <?php } ?>
+</section>
 ```
 
 **Array mapping in JSX expressions is also supported:**
