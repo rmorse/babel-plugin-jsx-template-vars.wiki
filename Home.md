@@ -20,9 +20,9 @@ In Handlebars this might be: ```{{name}}``` and in PHP it might look like this: 
 
 Using this transform you will be able to use the same JSX code you've written, to output a Handlebars or PHP version of the same application.  
 
-Remember, it won't be interactive, this is only for generating an initial pre-render to achieve SSR.
+_Remember, it won't be interactive, this is only for generating an initial pre-render to achieve SSR._
 
-There are **a fair few limitations** so your mileage may vary.
+> There are **a fair few limitations** so your mileage may vary.
 
 ## Workflow
 1. Assumes you already have a React/Preact app with your development/production builds setup.
