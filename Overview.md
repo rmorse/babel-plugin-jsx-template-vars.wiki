@@ -175,6 +175,12 @@ Person.templateVars = [ 'name', 'favoriteColor' ];
 
 **Please [open an issue](https://github.com/rmorse/babel-plugin-jsx-template-vars/issues/new) if you have a demo project in other languages and we'll add it here.**
 
+## Documentation
+
+I think I mentioned that there are **significant limitations** with the different variable types - its important to understand how these work in order to use this transform effectively.
+
+[More information is being added to the docs, currently on our github Wiki](https://github.com/rmorse/babel-plugin-jsx-template-vars/wiki).
+
 ## Caveats
 
 ### This is currently experimental
