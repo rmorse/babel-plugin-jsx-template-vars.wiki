@@ -40,7 +40,7 @@ There are **a fair few limitations** so your mileage may vary.
 ### 2. Add to babel as a plugin to your pre-render build
 
 #### E.g. With babel-loader + webpack
-_This should only be added to you **pre-render** build._
+_This should only be added to your **pre-render** build._
 ```js
 {
     test: /\.(js|jsx|tsx|ts)$/,
