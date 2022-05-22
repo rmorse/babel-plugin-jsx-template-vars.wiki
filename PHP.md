@@ -44,6 +44,7 @@ Therefor an object must be created in the same scope such as:
 	$data = array(
 		'name' => 'Mary',
 	);
+	include dirname(__FILE__) . '/path/to/template.php';
 ?>
 ```
 
