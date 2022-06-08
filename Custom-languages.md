@@ -14,29 +14,29 @@ This is an example of a custom language `phpwp` - essentially - **PHP for WordPr
 const phpwp = {
   name: 'phpwp',
 	replace: {
-		format: `<?php echo esc_html( $data[ "||%1||" ] ); ?>`,
+		format: `<?php echo esc_html( $data[ '||%1||' ] ); ?>`,
 	},
 	list: {
-		open: `<?php foreach ( $data[ "||%1||" ] as $item ) { ?>`,
+		open: `<?php foreach ( $data[ '||%1||' ] as $item ) { ?>`,
 		close: `<?php } ?>`,
-		formatObjectProperty: `<?php echo esc_html( $item[ "||%1||" ] ); ?>`,
+		formatObjectProperty: `<?php echo esc_html( $item[ '||%1||' ] ); ?>`,
 		formatPrimitive: `<?php echo esc_html( $item ); ?>`,
 	},
 	control: {
 		ifTruthy: {
-			open: `<?php if ( $data[ "||%1||" ] ) { ?>`,
+			open: `<?php if ( $data[ '||%1||' ] ) { ?>`,
 			close: '<?php } ?>',
 		},
 		ifFalsy: {
-			open: `<?php if ( ! $data[ "||%1||" ] ) { ?>`,
+			open: `<?php if ( ! $data[ '||%1||' ] ) { ?>`,
 			close: '<?php } ?>',
 		},
 		ifEqual: {
-			open: `<?php if ( $data[ "||%1||" ] === ||%2|| ) { ?>`,
+			open: `<?php if ( $data[ '||%1||' ] === ||%2|| ) { ?>`,
 			close: '<?php } ?>',
 		},
 		ifNotEqual: {
-			open: `<?php if ( $data[ "||%1||" ] !== ||%2|| ) { ?>`,
+			open: `<?php if ( $data[ '||%1||' ] !== ||%2|| ) { ?>`,
 			close: '<?php } ?>',
 		},
 	}
