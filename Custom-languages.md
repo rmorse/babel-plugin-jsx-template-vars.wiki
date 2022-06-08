@@ -11,7 +11,7 @@ This is an example of a custom language `phpwp` - essentially - **PHP for WordPr
 
 
 ```js
-const phpwp = {
+const myCustomLanguage = {
   name: 'phpwp',
 	replace: {
 		format: `<?php echo esc_html( $data[ '||%1||' ] ); ?>`,
@@ -47,9 +47,9 @@ To register and use this language, you have to specify in your babel config that
 
 ```js
 plugins: [ 
-	[ 'babel-plugin-jsx-template-vars', { language: 'phpwp', customLanguage: phpwp } ],
+	[ 'babel-plugin-jsx-template-vars', { language: 'phpwp', customLanguage: myCustomLanguage } ],
 ],
 ```
 
-What's important here is that the `language` value matches the `name` property supplied to the object `phpwp`, which in this case is also `phpwp`.
+What's important here is that the `language` value matches the `name` property supplied to the object `myCustomLanguage`, which in this case is `phpwp`.
 
