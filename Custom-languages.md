@@ -7,49 +7,68 @@ Custom languages are supported and can be defined in your build process by passi
 
 A custom language doesn't have be a different language to the ones we provide, but also allows you add your own modifications, such as escaping functions, and variable names that are output.
 
-This is an example of a custom language `phpwp` - essentially - **PHP for WordPress**, which includes the WordPress escaping function `esc_html()` in the PHP output, otherwise, it is an [exact copy of the php language supplied with this plugin](https://github.com/rmorse/babel-plugin-jsx-template-vars/blob/main/languages/php.js):
+This is an example of a custom language which includes the WordPress escaping function `esc_html()` in the PHP output, otherwise, it is an [exact copy of the php language supplied with this plugin](https://github.com/rmorse/babel-plugin-jsx-template-vars/blob/main/language/languages/php.json):
+
+All language files are supplied in JSON format.
 
 
 ```js
-const myCustomLanguage = {
-  name: 'phpwp',
-	replace: {
-		format: `<?php echo esc_html( $data[ '||%1||' ] ); ?>`,
+{
+	"replace": {
+		"format": "<?php echo esc_html( $||%var||[ '||%1||' ], ENT_QUOTES ); ?>"
 	},
-	list: {
-		open: `<?php foreach ( $data[ '||%1||' ] as $item ) { ?>`,
-		close: `<?php } ?>`,
-		formatObjectProperty: `<?php echo esc_html( $item[ '||%1||' ] ); ?>`,
-		formatPrimitive: `<?php echo esc_html( $item ); ?>`,
+	"list": {
+		"open": "<?php foreach ( $||%var||[ '||%1||' ] as $||%subVar|| ) { ?>",
+		"close": "<?php } ?>",
+		"objectProperty": "<?php echo esc_html( $||%subVar||[ '||%1||' ], ENT_QUOTES ); ?>",
+		"primitive": "<?php echo esc_html( $||%subVar||, ENT_QUOTES ); ?>"
 	},
-	control: {
-		ifTruthy: {
-			open: `<?php if ( $data[ '||%1||' ] ) { ?>`,
-			close: '<?php } ?>',
+	"control": {
+		"ifTruthy": {
+			"open": "<?php if ( $||%var||[ '||%1||' ] ) { ?>",
+			"close": "<?php } ?>"
 		},
-		ifFalsy: {
-			open: `<?php if ( ! $data[ '||%1||' ] ) { ?>`,
-			close: '<?php } ?>',
+		"ifFalsy": {
+			"open": "<?php if ( ! $||%var||[ '||%1||' ] ) { ?>",
+			"close": "<?php } ?>"
 		},
-		ifEqual: {
-			open: `<?php if ( $data[ '||%1||' ] === ||%2|| ) { ?>`,
-			close: '<?php } ?>',
+		"ifEqual": {
+			"open": "<?php if ( $||%var||[ '||%1||' ] === ||%2|| ) { ?>",
+			"close": "<?php } ?>"
 		},
-		ifNotEqual: {
-			open: `<?php if ( $data[ '||%1||' ] !== ||%2|| ) { ?>`,
-			close: '<?php } ?>',
-		},
+		"ifNotEqual": {
+			"open": "<?php if ( $||%var||[ '||%1||' ] !== ||%2|| ) { ?>",
+			"close": "<?php } ?>"
+		}
 	}
-};
+}
 ```
 
-To register and use this language, you have to specify in your babel config that the `phpwp` language will be used, and then supply it as a `customLanguage`:
+To register and use this language, there are two ways to do this.
+
+For both methods, the above language definition must be added to a custom file.
+
+
+### 1. Create a `.tvlang` file in the root of your project
+```./.tvlang```
+With the above json - and do not supply a language argument to the plugins initialisation, eg:
 
 ```js
 plugins: [ 
-	[ 'babel-plugin-jsx-template-vars', { language: 'phpwp', customLanguage: myCustomLanguage } ],
+	'babel-plugin-jsx-template-vars',
 ],
 ```
+The file will be detected and used automatically.
 
-What's important here is that the `language` value matches the `name` property supplied to the object `myCustomLanguage`, which in this case is `phpwp`.
+### 2. Use a custom name and location for your language definition
 
+We could use
+```./includes/mylang.json```
+
+To instruct this plugin to use the definittion, we just need to supply a path to the file:
+
+```js
+plugins: [ 
+	[ 'babel-plugin-jsx-template-vars', { customLanguage: './includes/mylang.json' } ],
+],
+```
