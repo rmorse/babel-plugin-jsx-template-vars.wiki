@@ -15,13 +15,13 @@ All language files are supplied in JSON format.
 ```js
 {
 	"replace": {
-		"format": "<?php echo esc_html( $||%var||[ '||%1||' ], ENT_QUOTES ); ?>"
+		"format": "<?php echo esc_html( $||%var||[ '||%1||' ] ); ?>"
 	},
 	"list": {
 		"open": "<?php foreach ( $||%var||[ '||%1||' ] as $||%subVar|| ) { ?>",
 		"close": "<?php } ?>",
-		"objectProperty": "<?php echo esc_html( $||%subVar||[ '||%1||' ], ENT_QUOTES ); ?>",
-		"primitive": "<?php echo esc_html( $||%subVar||, ENT_QUOTES ); ?>"
+		"objectProperty": "<?php echo esc_html( $||%subVar||[ '||%1||' ] ); ?>",
+		"primitive": "<?php echo esc_html( $||%subVar|| ); ?>"
 	},
 	"control": {
 		"ifTruthy": {
