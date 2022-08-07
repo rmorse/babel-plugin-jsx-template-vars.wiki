@@ -83,8 +83,8 @@ By signifying the variable as a control variable, the statement and expression i
         ```jsx
         { isActive !== 'yes' && <>...</> }
         ```
- - The subject (or template var) must on the left of the expression - e.g., `{ isActive === 'yes' && <>...</> }`
-      Do not do this: `{ 'yes' === isActive && <>...</> }`.
+ - **New**: the subject (or template var) can be on either side of the expression - e.g., `{ isActive === 'yes' && <>...</> }` or `{ 'yes' === isActive && <>...</> }`
+ - **New**: supports combining multiple template vars in expressions - e.g., `{ isActive === anotherVar && <>...</> }`
 
 _Support for more expression types is planned._
 
