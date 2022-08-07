@@ -68,7 +68,7 @@ Then you can use it in the rest of your language definition - `[%aformattedvar]`
 },
 ```
 #### Reserved variable names
-Internally there are only 3 used variables:
+There are 3 variables you can use:
 
 - `_variable_`
 - `_context_`
