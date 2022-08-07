@@ -14,36 +14,69 @@ All language files are supplied in JSON format.
 
 ```js
 {
+	"variables": {
+		"context": "$[%_context_]",
+		"subcontext": "$[%_subcontext_]",
+		"variable": "$[%_context_]['[%_variable_]']",
+		"subvariable": "$[%_subcontext_]['[%_variable_]']"
+	},
 	"replace": {
-		"format": "<?php echo esc_html( $||%var||[ '||%1||' ] ); ?>"
+		"format": "<?php echo esc_html( [%variable], ENT_QUOTES ); ?>"
 	},
 	"list": {
-		"open": "<?php foreach ( $||%var||[ '||%1||' ] as $||%subVar|| ) { ?>",
+		"open": "<?php foreach ( [%variable] as [%subcontext] ) { ?>",
 		"close": "<?php } ?>",
-		"objectProperty": "<?php echo esc_html( $||%subVar||[ '||%1||' ] ); ?>",
-		"primitive": "<?php echo esc_html( $||%subVar|| ); ?>"
+		"objectProperty": "<?php echo esc_html( [%subvariable], ENT_QUOTES ); ?>",
+		"primitive": "<?php echo esc_html( [%subcontext], ENT_QUOTES ); ?>"
 	},
 	"control": {
 		"ifTruthy": {
-			"open": "<?php if ( $||%var||[ '||%1||' ] ) { ?>",
+			"open": "<?php if ( [%variable] ) { ?>",
 			"close": "<?php } ?>"
 		},
 		"ifFalsy": {
-			"open": "<?php if ( ! $||%var||[ '||%1||' ] ) { ?>",
+			"open": "<?php if ( ! [%variable] ) { ?>",
 			"close": "<?php } ?>"
 		},
 		"ifEqual": {
-			"open": "<?php if ( $||%var||[ '||%1||' ] === ||%2|| ) { ?>",
+			"open": "<?php if ( [%variable] === [%variable] ) { ?>",
 			"close": "<?php } ?>"
 		},
 		"ifNotEqual": {
-			"open": "<?php if ( $||%var||[ '||%1||' ] !== ||%2|| ) { ?>",
+			"open": "<?php if ( [%variable] !== [%variable] ) { ?>",
+			"close": "<?php } ?>"
+		},
+		"else": {
+			"open": "<?php else { ?>",
 			"close": "<?php } ?>"
 		}
 	}
 }
 ```
+### Variables
+Variables are a way to create your own custom tags.
+Define a variable in the variables section:
+```
+"variables": {
+	"aformattedvar": "$[%_subcontext_]['[%_variable_]']",
+},
+```
+Then you can use it in the rest of your language definition - `[%aformattedvar]`:
+```
+"replace": {
+	"format": "<?php echo esc_html( [%aformattedvar], ENT_QUOTES ); ?>"
+},
+```
+#### Reserved variable names
+Internally there are only 3 used variables:
 
+- `_variable_`
+- `_context_`
+- `_subcontext_`
+
+You should be able to use these and custom variables to compse your language.
+
+--------
 To register and use this language, there are two ways to do this.
 
 For both methods, the above language definition must be added to a custom file.
