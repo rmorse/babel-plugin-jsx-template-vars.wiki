@@ -74,7 +74,7 @@ There are 3 variables you can use:
 - `_context_`
 - `_subcontext_`
 
-You should be able to use these and custom variables to compse your language.
+You should be able to use these and custom variables to compose a language.
 
 --------
 To register and use this language, there are two ways to do this.
